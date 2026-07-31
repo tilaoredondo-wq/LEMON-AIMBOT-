@@ -173,7 +173,7 @@ end)
 RunService.RenderStepped:Connect(function()
 	if isAiming and targetPlayer and targetPlayer.Character then
 		local character = targetPlayer.Character
-		local torso = character:FindFirstChild("Head") or character:FindFirstChild("Head")
+		local torso = character:FindFirstChild("Torso") or character:FindFirstChild("UpperTorso")
 		
 		if torso and LocalPlayer.Character then
 			local currentCFrame = Camera.CFrame
